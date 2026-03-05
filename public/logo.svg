@@ -1,17 +1,16 @@
-<svg width="550" height="500" viewBox="0 0 120 48" xmlns="http://www.w3.org/2000/svg" aria-label="MG logo" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="550" height="500" viewBox="0 0 120 130" xmlns="http://www.w3.org/2000/svg" aria-label="PP logo" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink">
   <style>
-    @import url(https://fonts.googleapis.com/css2?family=Outfit:wght@100..900);
+    @import url(https://fonts.googleapis.com/css2?family=Outfit:wght@800);
     .logo-text {
       font-family: 'Outfit', sans-serif;
-      font-size: 75px;
+      font-size: 85px;
       font-weight: 800;
-      fill: white;
+      fill: black;
     }
   </style>
-  <!-- <circle cx="60" cy="25" r="52" fill="null"/> -->
-  <text x="-3" y="48" class="logo-text">M</text>
-  <text x="60" y="48" class="logo-text">G</text>
-  <circle cx="60" cy="65" r="10" fill="#f5c400"/>
+  <text x="5" y="90" class="logo-text">P</text>
+  <text x="60" y="90" class="logo-text">P</text>
+  <circle cx="58" cy="112" r="12" fill="#06B6D4"/>
 </svg>
 <!-- <svg width="550" height="500" viewBox="0 0 120 48" xmlns="http://www.w3.org/2000/svg" aria-label="MG logo" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink">
   <style>

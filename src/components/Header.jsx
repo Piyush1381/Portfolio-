@@ -35,7 +35,7 @@ const Header = () => {
               <span className="text-black font-bold text-xs">MG</span>
             </div> */}
             <h1 className="ml-2 text-2xl font-bold text-black dark:text-white tracking-tight cursor-pointer">
-              MG<span className="text-accent">.</span>
+              PP<span className="text-accent">.</span>
             </h1>
           </div>
 
