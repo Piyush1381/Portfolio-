@@ -1,0 +1,89 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    /* Dynamic Theme Variables */
+    /* Default fallback values matching the original hardcoded arrays */
+    --color-primary-default: 26 26 26;
+    --color-secondary-default: 245 245 245;
+    --color-accent: 250 204 21;
+
+    --primary: var(--color-primary-default);
+    --secondary: var(--color-secondary-default);
+    --accent: var(--color-accent);
+  }
+
+  .dark {
+    --primary: var(--color-secondary-default);
+    --secondary: var(--color-primary-default);
+    --accent: var(--color-accent);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-zinc-50 dark:bg-black text-slate-900 dark:text-slate-200 font-sans antialiased transition-colors duration-300;
+  }
+
+  ::selection {
+    background-color: rgb(var(--accent));
+    color: black;
+  }
+
+  /* Modern Scrollbar Styles */
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar,
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+    display: block !important;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgb(var(--accent) / 0.2);
+    border-radius: 20px;
+    border: 3px solid transparent;
+    background-clip: content-box;
+    transition: background 0.3s ease;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgb(var(--accent) / 0.4);
+    background-clip: content-box;
+  }
+
+  .dark ::-webkit-scrollbar-thumb {
+    background: rgb(var(--accent) / 0.3);
+  }
+
+  .dark ::-webkit-scrollbar-thumb:hover {
+    background: rgb(var(--accent) / 0.5);
+  }
+
+  /* Firefox support */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgb(var(--primary) / 1) transparent;
+  }
+
+  .dark * {
+    scrollbar-width: thin;
+    scrollbar-color: rgb(var(--accent) / 0.6) transparent;
+  }
+}

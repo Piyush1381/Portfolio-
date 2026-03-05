@@ -1,0 +1,124 @@
+{
+  "role": "Full Stack Developer",
+  "summary": "I design and develop end-to-end web solutions that are fast, scalable, and built to perform in the real world.",
+  "quote": "LET'S BUILD SOMETHING EXTRAORDINARY",
+  "hashtags": [
+    "JAVASCRIPT",
+    "REACTJS",
+    "TYPESCRIPT",
+    "NODEJS",
+    "SQL",
+    "MONGODB"
+  ],
+  "personalInfo": {
+    "firstName": "PIYUSH",
+    "lastName": "PRAJAPATI",
+    "location": "India"
+  },
+  "skills": [
+    {
+      "category": "Frontend",
+      "items": [
+        "React.js",
+        "React Native",
+        "TypeScript",
+        "JavaScript (ES6+)",
+        "Redux Toolkit",
+        "Tailwind CSS",
+        "Material UI",
+        "shadcn/ui",
+        "HTML5/CSS3"
+      ]
+    },
+    {
+      "category": "Backend",
+      "items": [
+        "Node.js",
+        "Express.js",
+        "RESTful APIs",
+        "Redis",
+        "Swagger",
+        "Postman"
+      ]
+    },
+    {
+      "category": "Databases",
+      "items": ["SQL", "MongoDB"]
+    },
+    {
+      "category": "Tools",
+      "items": ["Git", "GitHub", "Cursor IDE", "AI Tools"]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Software Developer",
+      "company": "Digital Meta Works",
+      "period": "OCT 2023 - Present",
+      "description": [
+        "Built end-to-end features for a multi-organization document management platform using React.js, Node.js, and Express.js.",
+        "Developed dynamic forms and RESTful APIs for document processing, validation, and secure file handling.",
+        "Implemented Excel generation, file uploads/downloads, and optimized performance with lazy loading and memoization.",
+        "Refactored code into scalable, reusable components and services.",
+        "Used AI-assisted development (vibe coding) to deliver features up to 10× faster while maintaining security and code quality."
+      ]
+    },
+    {
+      "role": "Frontend Intern",
+      "company": "Meliorate Technology Private Limited",
+      "period": "Dec 2023 - May 24",
+      "description": [
+        "Developed responsive UI components using React.js, JavaScript, and Tailwind CSS.",
+        "Integrated REST APIs to enable dynamic data rendering across application modules.",
+        "Improved UI performance and maintainability through component reuse and code optimization.",
+        "Worked closely with designers and backend developers to deliver production-ready features."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Community Track",
+      "description": "Collaborative task and project management system designed to streamline team workflows and enhance productivity.",
+      "tags": ["React", "Node.js", "MongoDB"],
+      "github": "https://github.com/username/CommUnityTrack-ui",
+      "preview": ""
+    },
+    {
+      "title": "Aspiration Trail",
+      "description": "Interactive learning and growth platform fostering skill development through gamified pathways and mentorship.",
+      "tags": ["React", "Tailwind CSS", "Express"],
+      "github": "https://github.com/username/aspirationtrail-ui",
+      "preview": ""
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. in Information Technology",
+      "institution": "Mumbai University (MU), India",
+      "year": "2021",
+      "cgpa": "6.75"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Winner - SYM2024 Hackathon",
+      "description": "Recognized for rapid problem-solving, teamwork, and end-to-end development of innovative solutions."
+    },
+    {
+      "title": " Certified Graphic Design Intern",
+      "description": "Elixir Digital Media - Gained practical experience in visual communication and design principles."
+    }
+  ],
+  "contact": {
+    "email": "prajapatipiyush141@gmail.com",
+    "phone": "8452956909",
+    "location": "Mumbai, India",
+    "linkedin": "https://www.linkedin.com/in/piyush-prajapati-0a1279214?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    "github": "https://github.com/Piyush1381"
+  },
+  "theme": {
+    "primary": "#1a1a1a",
+    "secondary": "#f5f5f5",
+    "accent": "#FACC15"
+  }
+}
