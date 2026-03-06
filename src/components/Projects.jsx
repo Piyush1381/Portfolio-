@@ -39,10 +39,10 @@ const Projects = () => {
                 <h3 className="text-xl font-bold text-gray-200 dark:text-white mb-3">
                   {project.title}
                 </h3>
-                <p className="text-gray-400 dark:text-gray-400 text-sm mb-6 h-20 leading-relaxed">
+                <p className="text-gray-400 dark:text-gray-400 text-sm mb-6 min-h-20 h-fit leading-relaxed">
                   {project.description}
                 </p>
-                <div className="flex flex-wrap gap-2">
+                <div className="flex flex-wrap gap-2 mt-2">
                   {project.tags.map((tag) => (
                     <span
                       key={tag}

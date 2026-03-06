@@ -4,6 +4,9 @@ import { GraduationCap, Award } from "lucide-react";
 import portfolioData from "../data/portfolio.json";
 
 const EducationAndAchievements = () => {
+  const getHeight = (item) => {
+    return item.length > 1 ? "h-[calc(50%-12px)] " : "h-full ";
+  };
   return (
     <section className="py-24 bg-gray-50 dark:bg-black transition-colors duration-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -44,7 +47,9 @@ const EducationAndAchievements = () => {
                       } `}
                     />
                   </div>
-                  <div className="bg-gray-800 dark:bg-white/5 p-8 rounded-2xl border border-slate-300 hover:border-slate-400 dark:border-white/10 shadow-sm hover:shadow-md transition-all ease-in-out duration-1000 h-[calc(50%-12px)] flex flex-col justify-center group">
+                  <div
+                    className={`${getHeight(portfolioData?.education?.length)} bg-gray-800 dark:bg-white/5 p-8 rounded-2xl border border-slate-300 hover:border-slate-400 dark:border-white/10 shadow-sm hover:shadow-md transition-all ease-in-out duration-1000  flex flex-col justify-center group`}
+                  >
                     <div className="flex justify-between items-start mb-2">
                       <div>
                         <h4 className="text-lg font-bold text-gray-200 dark:text-white">
@@ -81,11 +86,11 @@ const EducationAndAchievements = () => {
               </h3>
             </div>
 
-            <div className="space-y-6 flex-1">
+            <div className="space-y-6 flex-1 h-full">
               {portfolioData?.achievements?.map((achievement, index) => (
                 <div
                   key={index}
-                  className="bg-gray-800 dark:bg-white/5 p-8 rounded-2xl border border-slate-300 hover:border-slate-400 dark:border-white/10 hover:border-accent/50 transition-all ease-in-out duration-1000 shadow-sm hover:shadow-md h-[calc(50%-12px)] flex flex-col justify-start group"
+                  className={`${portfolioData?.achievements.length > 1 ? "h-[calc(50%-12px)] " : "h-full "} bg-gray-800 dark:bg-white/5 p-8 rounded-2xl border border-slate-300 hover:border-slate-400 dark:border-white/10 hover:border-accent/50 transition-all ease-in-out duration-1000 shadow-sm hover:shadow-md  flex flex-col justify-start group`}
                 >
                   <h4 className="text-lg font-bold text-gray-200 dark:text-white mb-2">
                     {achievement?.title}

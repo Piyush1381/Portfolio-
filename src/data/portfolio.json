@@ -64,8 +64,8 @@
       ]
     },
     {
-      "role": "Frontend Intern",
-      "company": "Meliorate Technology Private Limited",
+      "role": "Junior Devloper",
+      "company": "vRemebers Technology Private Limited",
       "period": "Dec 2023 - May 24",
       "description": [
         "Developed responsive UI components using React.js, JavaScript, and Tailwind CSS.",
@@ -77,17 +77,17 @@
   ],
   "projects": [
     {
-      "title": "Community Track",
-      "description": "Collaborative task and project management system designed to streamline team workflows and enhance productivity.",
-      "tags": ["React", "Node.js", "MongoDB"],
-      "github": "https://github.com/username/CommUnityTrack-ui",
+      "title": "Corporate Travel Booking System",
+      "description": "Hands-on experience in frontend development including UI implementation, API integration, and Redux state management. Contributed to developing a multi-service travel booking platform supporting Car, Bus, Train, and Guesthouse reservations.",
+      "tags": ["React", "Java", "SQL"],
+      "github": "Projects maintained in private repositories due to confidentiality.",
       "preview": ""
     },
     {
-      "title": "Aspiration Trail",
+      "title": "Portfolio Analysis Dashboard",
       "description": "Interactive learning and growth platform fostering skill development through gamified pathways and mentorship.",
-      "tags": ["React", "Tailwind CSS", "Express"],
-      "github": "https://github.com/username/aspirationtrail-ui",
+      "tags": ["React", "Tailwind CSS", "Node.js", "MongoDB", "Express"],
+      "github": "https://github.com/Piyush1381/Portfolio-Analysis-Dashboard",
       "preview": ""
     }
   ],
@@ -101,12 +101,8 @@
   ],
   "achievements": [
     {
-      "title": "Winner - SYM2024 Hackathon",
+      "title": "Participated in - SYM2025 Hackathon",
       "description": "Recognized for rapid problem-solving, teamwork, and end-to-end development of innovative solutions."
-    },
-    {
-      "title": " Certified Graphic Design Intern",
-      "description": "Elixir Digital Media - Gained practical experience in visual communication and design principles."
     }
   ],
   "contact": {
