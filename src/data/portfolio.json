@@ -89,6 +89,13 @@
       "tags": ["React", "Tailwind CSS", "Node.js", "MongoDB", "Express"],
       "github": "https://github.com/Piyush1381/Portfolio-Analysis-Dashboard",
       "preview": ""
+    },
+    {
+      "title": "To-Do App",
+      "description": "Developed a robust React To-Do App with Tailwind CSS, enabling seamless task management, editing, and local data persistence.",
+      "tags": ["React", "Tailwind", "JS"],
+      "github": "",
+      "preview": ""
     }
   ],
   "education": [
